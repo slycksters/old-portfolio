@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/old-portfolio/static/css/main.cfa3b69c.css",
-    "main.js": "/old-portfolio/static/js/main.31994d63.js",
+    "main.js": "/old-portfolio/static/js/main.5dd7743c.js",
     "static/media/swarm-anima-squad-music.mp3": "/old-portfolio/static/media/swarm-anima-squad-music.397d3ab4af92bcc12971.mp3",
     "static/media/b2bme.png": "/old-portfolio/static/media/b2bme.119df22e46f54502c212.png",
     "static/media/tv-scheduling.png": "/old-portfolio/static/media/tv-scheduling.705d3597a2841663083a.png",
@@ -12,10 +12,10 @@
     "static/media/sxz-logo.png": "/old-portfolio/static/media/sxz-logo.179ffc7b69ac664e44bc.png",
     "index.html": "/old-portfolio/index.html",
     "main.cfa3b69c.css.map": "/old-portfolio/static/css/main.cfa3b69c.css.map",
-    "main.31994d63.js.map": "/old-portfolio/static/js/main.31994d63.js.map"
+    "main.5dd7743c.js.map": "/old-portfolio/static/js/main.5dd7743c.js.map"
   },
   "entrypoints": [
     "static/css/main.cfa3b69c.css",
-    "static/js/main.31994d63.js"
+    "static/js/main.5dd7743c.js"
   ]
 }
